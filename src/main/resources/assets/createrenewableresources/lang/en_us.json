@@ -1,0 +1,13 @@
+{
+  "itemGroup.createrenewableresources": "Example Mod Tab",
+  "block.createrenewableresources.example_block": "Example Block",
+  "item.createrenewableresources.example_item": "Example Item",
+
+  "createrenewableresources.configuration.title": "Create: Renewable Resources Configs",
+  "createrenewableresources.configuration.section.createrenewableresources.common.toml": "Create: Renewable Resources Configs",
+  "createrenewableresources.configuration.section.createrenewableresources.common.toml.title": "Create: Renewable Resources Configs",
+  "createrenewableresources.configuration.items": "Item List",
+  "createrenewableresources.configuration.logDirtBlock": "Log Dirt Block",
+  "createrenewableresources.configuration.magicNumberIntroduction": "Magic Number Text",
+  "createrenewableresources.configuration.magicNumber": "Magic Number"
+}
